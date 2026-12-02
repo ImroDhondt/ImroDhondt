@@ -125,7 +125,7 @@ A native Android educational game where players diagnose illnesses, treat patien
 - Progression systems and accessibility options
 - 457 passing unit tests
 
-<sub>[Read the case study →](https://imrodhondt.be/en/projects/freeze-or-sneeze/)</sub>
+<sub>[Visit the game's website →](https://freezeorsneeze.imrodhondt.be/) · [Read the case study →](https://imrodhondt.be/en/projects/freeze-or-sneeze/)</sub>
 
 <br>
 
